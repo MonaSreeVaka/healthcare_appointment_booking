@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Radhika",
+    "specialization": "Cardiologist",
+    "image": "https://randomuser.me/api/portraits/women/65.jpg",
+    "available": true,
+    "bio": "10 years of experience. Expert in heart-related treatments."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Aditya",
+    "specialization": "Dermatologist",
+    "image": "https://randomuser.me/api/portraits/men/33.jpg",
+    "available": false,
+    "bio": "Skilled in skincare and cosmetic treatments."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Supriya",
+    "specialization": "Ophthalmologist",
+    "image": "https://randomuser.me/api/portraits/women/44.jpg",
+    "available": true,
+    "bio": "Specialized in comprehensive eye care, with expertise in diagnosing and treating a wide range of eye conditions."
+  },
+  {
+    "id": 4,
+    "name": "Dr. Moksha",
+    "specialization": "Neurologist",
+    "image": "https://randomuser.me/api/portraits/men/22.jpg",
+    "available": false,
+    "bio": "Highly skilled Neurologist with 15 years of experience in diagnosing and treating a wide range of neurological conditions."
+  },
+  {
+    "id": 5,
+    "name": "Dr. Raghuram",
+    "specialization": "Dentist",
+    "image": "https://randomuser.me/api/portraits/men/12.jpg",
+    "available": true,
+    "bio": "Skilled dentist providing comprehensive oral care with a focus on patient comfort and education"
+  }
+
+]
